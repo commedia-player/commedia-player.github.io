@@ -1,0 +1,1 @@
+import{_t as e,it as t,n,rt as r}from"./chunks/framework.Bv8nlWYa.js";var i=JSON.parse(`{"title":"Events","description":"","frontmatter":{},"headers":[],"relativePath":"api/events.md","filePath":"api/events.md"}`),a=n({name:`api/events.md`},[[`render`,function(n,i,a,o,s,c){return e(),r(`div`,null,[...i[0]||=[t("",21)]])}]]);export{i as __pageData,a as default};

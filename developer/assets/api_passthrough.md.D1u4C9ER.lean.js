@@ -1,0 +1,1 @@
+import{_t as e,it as t,n,rt as r}from"./chunks/framework.Bv8nlWYa.js";var i=JSON.parse(`{"title":"Passthrough","description":"","frontmatter":{},"headers":[],"relativePath":"api/passthrough.md","filePath":"api/passthrough.md"}`),a=n({name:`api/passthrough.md`},[[`render`,function(n,i,a,o,s,c){return e(),r(`div`,null,[...i[0]||=[t("",8)]])}]]);export{i as __pageData,a as default};

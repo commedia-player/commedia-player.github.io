@@ -1,0 +1,1 @@
+import{_t as e,it as t,n,rt as r}from"./chunks/framework.Bv8nlWYa.js";var i=JSON.parse(`{"title":"Haptic Devices","description":"","frontmatter":{},"headers":[],"relativePath":"guide/haptics.md","filePath":"guide/haptics.md"}`),a=n({name:`guide/haptics.md`},[[`render`,function(n,i,a,o,s,c){return e(),r(`div`,null,[...i[0]||=[t("",16)]])}]]);export{i as __pageData,a as default};

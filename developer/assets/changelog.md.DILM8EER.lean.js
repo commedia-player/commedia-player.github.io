@@ -1,0 +1,1 @@
+import{_t as e,it as t,n,rt as r}from"./chunks/framework.Bv8nlWYa.js";var i=JSON.parse(`{"title":"Changelog","description":"","frontmatter":{},"headers":[],"relativePath":"changelog.md","filePath":"changelog.md"}`),a=n({name:`changelog.md`},[[`render`,function(n,i,a,o,s,c){return e(),r(`div`,null,[...i[0]||=[t("",18)]])}]]);export{i as __pageData,a as default};
